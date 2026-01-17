@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven Cafe - Order Online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Brew Haven Cafe</h1>
+        <p>Where Every Cup Feels Like Home</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="order.html">Order Online</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <section>
+        <h2>Order Online</h2>
+        <p>Place your order for pickup. Select items, enter quantities, and we'll prepare it fresh!</p>
+        <form id="order-form">
+            <div class="order-item">
+                <label>Espresso ($3.50 each)</label>
+                <input type="number" id="espresso-qty" min="0" value="0">
+            </div>
+            <div class="order-item">
+                <label>Butter Croissant ($4.00 each)</label>
+                <input type="number" id="croissant-qty" min="0" value="0">
+            </div>
+            <div class="order-item">
+                <label>Vanilla Latte ($4.50 each)</label>
+                <input type="number" id="latte-qty" min="0" value="0">
+            </div>
+            <div class="order-item">
+                <label>Blueberry Muffin ($3.00 each)</label>
+                <input type="number" id="muffin-qty" min="0" value="0">
+            </div>
+            <p>Total: $<span id="total">0.00</span></p>
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <textarea name="notes" placeholder="Special instructions"></textarea>
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2023 Brew Haven Cafe. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
